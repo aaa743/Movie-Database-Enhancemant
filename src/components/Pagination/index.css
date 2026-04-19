@@ -1,0 +1,26 @@
+.control-btn {
+  background-color: #01b4e4;
+  color: #ffffff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.control-btn:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.control-btn:hover:not(:disabled) {
+  background-color: #032541;
+}
+
+.page-no {
+  font-size: 18px;
+  font-weight: bold;
+  color: #171f46;
+  margin: 0 20px;
+}

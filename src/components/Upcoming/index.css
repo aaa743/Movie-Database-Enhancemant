@@ -1,0 +1,19 @@
+.upcoming-page-bg {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.route-page-body {
+  padding: 20px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}
+
+.list-unstyled {
+  list-style-type: none;
+}

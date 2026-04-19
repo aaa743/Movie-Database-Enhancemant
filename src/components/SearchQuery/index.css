@@ -1,0 +1,17 @@
+.empty-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  text-align: center;
+}
+
+.empty-view-container h1 {
+  color: #171f46;
+  font-size: 24px;
+}
+
+.empty-view-container p {
+  color: #64748b;
+}
